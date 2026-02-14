@@ -1,0 +1,641 @@
+[{
+    "name":"Pikachu",
+    "types":["Electric"],
+    "min_level":6,
+    "max_level":10
+
+},{
+    "name":"Zubat",
+    "types":["Poison","Flying"],
+    "min_level":3,
+    "max_level":8
+    
+},{
+    "name":"Ralts",
+    "types":["Psychic","Fairy"],
+    "min_level":6,
+    "max_level":10
+    
+},{
+    "name":"Houndour",
+    "types":["Dark","Fire"],
+    "min_level":8,
+    "max_level":10
+    
+},{
+    "name":"Shaymin",
+    "types":["Grass"],
+    "min_level":50,
+    "max_level":55
+    
+},{
+    "name":"Lickitung",
+    "types":["Normal"],
+    "min_level":17,
+    "max_level":20
+    
+},{
+    "name":"Bulbasaur",
+    "types":["Grass","Poison"],
+    "min_level":5,
+    "max_level":9
+},
+{
+    "name":"Charmander",
+    "types":["Fire"],
+    "min_level":5,
+    "max_level":9
+},
+{
+    "name":"Squirtle",
+    "types":["Water"],
+    "min_level":5,
+    "max_level":9
+},
+{
+    "name":"Pidgey",
+    "types":["Normal","Flying"],
+    "min_level":2,
+    "max_level":6
+},
+{
+    "name":"Caterpie",
+    "types":["Bug"],
+    "min_level":2,
+    "max_level":5
+},
+{
+    "name":"Weedle",
+    "types":["Bug","Poison"],
+    "min_level":2,
+    "max_level":5
+},
+{
+    "name":"Oddish",
+    "types":["Grass","Poison"],
+    "min_level":4,
+    "max_level":8
+},
+{
+    "name":"Growlithe",
+    "types":["Fire"],
+    "min_level":9,
+    "max_level":14
+},
+{
+    "name":"Abra",
+    "types":["Psychic"],
+    "min_level":6,
+    "max_level":10
+},
+{
+    "name":"Machop",
+    "types":["Fighting"],
+    "min_level":7,
+    "max_level":12
+},
+{
+    "name":"Geodude",
+    "types":["Rock","Ground"],
+    "min_level":5,
+    "max_level":10
+},
+{
+    "name":"Gastly",
+    "types":["Ghost","Poison"],
+    "min_level":10,
+    "max_level":14
+},
+{
+    "name":"Onix",
+    "types":["Rock","Ground"],
+    "min_level":12,
+    "max_level":18
+},
+{
+    "name":"Krabby",
+    "types":["Water"],
+    "min_level":8,
+    "max_level":13
+},
+{
+    "name":"Horsea",
+    "types":["Water"],
+    "min_level":10,
+    "max_level":15
+},
+{
+    "name":"Eevee",
+    "types":["Normal"],
+    "min_level":5,
+    "max_level":10
+},
+{
+    "name":"Dratini",
+    "types":["Dragon"],
+    "min_level":15,
+    "max_level":20
+},
+{
+    "name":"Chikorita",
+    "types":["Grass"],
+    "min_level":5,
+    "max_level":9
+},
+{
+    "name":"Cyndaquil",
+    "types":["Fire"],
+    "min_level":5,
+    "max_level":9
+},
+{
+    "name":"Totodile",
+    "types":["Water"],
+    "min_level":5,
+    "max_level":9
+},
+{
+    "name":"Mareep",
+    "types":["Electric"],
+    "min_level":6,
+    "max_level":11
+},
+{
+    "name":"Swinub",
+    "types":["Ice","Ground"],
+    "min_level":10,
+    "max_level":15
+},
+{
+    "name":"Larvitar",
+    "types":["Rock","Ground"],
+    "min_level":15,
+    "max_level":20
+},
+{
+    "name":"Treecko",
+    "types":["Grass"],
+    "min_level":5,
+    "max_level":9
+},
+{
+    "name":"Torchic",
+    "types":["Fire"],
+    "min_level":5,
+    "max_level":9
+},
+{
+    "name":"Mudkip",
+    "types":["Water"],
+    "min_level":5,
+    "max_level":9
+},
+{
+    "name":"Shroomish",
+    "types":["Grass"],
+    "min_level":6,
+    "max_level":10
+},
+{
+    "name":"Aron",
+    "types":["Steel","Rock"],
+    "min_level":10,
+    "max_level":15
+},
+{
+    "name":"Trapinch",
+    "types":["Ground"],
+    "min_level":10,
+    "max_level":14
+},
+{
+    "name":"Bagon",
+    "types":["Dragon"],
+    "min_level":15,
+    "max_level":20
+},
+{
+    "name":"Turtwig",
+    "types":["Grass"],
+    "min_level":5,
+    "max_level":9
+},
+{
+    "name":"Chimchar",
+    "types":["Fire"],
+    "min_level":5,
+    "max_level":9
+},
+{
+    "name":"Piplup",
+    "types":["Water"],
+    "min_level":5,
+    "max_level":9
+},
+{
+    "name":"Shinx",
+    "types":["Electric"],
+    "min_level":4,
+    "max_level":8
+},
+{
+    "name":"Riolu",
+    "types":["Fighting"],
+    "min_level":10,
+    "max_level":15
+},
+{
+    "name":"Gible",
+    "types":["Dragon","Ground"],
+    "min_level":15,
+    "max_level":20
+},
+{
+    "name":"Snivy",
+    "types":["Grass"],
+    "min_level":5,
+    "max_level":9
+},
+{
+    "name":"Tepig",
+    "types":["Fire"],
+    "min_level":5,
+    "max_level":9
+},
+{
+    "name":"Oshawott",
+    "types":["Water"],
+    "min_level":5,
+    "max_level":9
+},
+{
+    "name":"Axew",
+    "types":["Dragon"],
+    "min_level":12,
+    "max_level":18
+},
+{
+    "name":"Froakie",
+    "types":["Water"],
+    "min_level":5,
+    "max_level":9
+},
+{
+    "name":"Fennekin",
+    "types":["Fire"],
+    "min_level":5,
+    "max_level":9
+},
+{
+    "name":"Chespin",
+    "types":["Grass"],
+    "min_level":5,
+    "max_level":9
+},
+{
+    "name":"Rockruff",
+    "types":["Rock"],
+    "min_level":10,
+    "max_level":15
+},
+{
+    "name":"Rowlet",
+    "types":["Grass","Flying"],
+    "min_level":5,
+    "max_level":9
+},
+{
+    "name":"Litten",
+    "types":["Fire"],
+    "min_level":5,
+    "max_level":9
+},
+{
+    "name":"Popplio",
+    "types":["Water"],
+    "min_level":5,
+    "max_level":9
+},
+{
+    "name":"Dreepy",
+    "types":["Dragon","Ghost"],
+    "min_level":20,
+    "max_level":25
+},
+{
+    "name":"Sprigatito",
+    "types":["Grass"],
+    "min_level":5,
+    "max_level":9
+},
+{
+    "name":"Fuecoco",
+    "types":["Fire"],
+    "min_level":5,
+    "max_level":9
+},
+{
+    "name":"Quaxly",
+    "types":["Water"],
+    "min_level":5,
+    "max_level":9
+},{
+    "name":"Sandshrew",
+    "types":["Ground"],
+    "min_level":4,
+    "max_level":8
+},
+{
+    "name":"Vulpix",
+    "types":["Fire"],
+    "min_level":6,
+    "max_level":10
+},
+{
+    "name":"Jigglypuff",
+    "types":["Normal","Fairy"],
+    "min_level":5,
+    "max_level":9
+},
+{
+    "name":"Diglett",
+    "types":["Ground"],
+    "min_level":3,
+    "max_level":7
+},
+{
+    "name":"Meowth",
+    "types":["Normal"],
+    "min_level":4,
+    "max_level":8
+},
+{
+    "name":"Psyduck",
+    "types":["Water"],
+    "min_level":5,
+    "max_level":10
+},
+{
+    "name":"Poliwag",
+    "types":["Water"],
+    "min_level":4,
+    "max_level":9
+},
+{
+    "name":"Magnemite",
+    "types":["Electric","Steel"],
+    "min_level":8,
+    "max_level":12
+},
+{
+    "name":"Doduo",
+    "types":["Normal","Flying"],
+    "min_level":6,
+    "max_level":11
+},
+{
+    "name":"Seel",
+    "types":["Water"],
+    "min_level":8,
+    "max_level":13
+},
+{
+    "name":"Grimer",
+    "types":["Poison"],
+    "min_level":8,
+    "max_level":12
+},
+{
+    "name":"Shellder",
+    "types":["Water"],
+    "min_level":10,
+    "max_level":15
+},
+{
+    "name":"Drowzee",
+    "types":["Psychic"],
+    "min_level":8,
+    "max_level":13
+},
+{
+    "name":"Voltorb",
+    "types":["Electric"],
+    "min_level":7,
+    "max_level":11
+},
+{
+    "name":"Cubone",
+    "types":["Ground"],
+    "min_level":9,
+    "max_level":14
+},
+{
+    "name":"Koffing",
+    "types":["Poison"],
+    "min_level":10,
+    "max_level":14
+},
+{
+    "name":"Rhyhorn",
+    "types":["Ground","Rock"],
+    "min_level":15,
+    "max_level":20
+},
+{
+    "name":"Tangela",
+    "types":["Grass"],
+    "min_level":12,
+    "max_level":16
+},
+{
+    "name":"Kangaskhan",
+    "types":["Normal"],
+    "min_level":20,
+    "max_level":25
+},
+{
+    "name":"Staryu",
+    "types":["Water"],
+    "min_level":10,
+    "max_level":15
+},
+{
+    "name":"Scyther",
+    "types":["Bug","Flying"],
+    "min_level":15,
+    "max_level":20
+},
+{
+    "name":"Pinsir",
+    "types":["Bug"],
+    "min_level":15,
+    "max_level":20
+},
+{
+    "name":"Lapras",
+    "types":["Water","Ice"],
+    "min_level":20,
+    "max_level":25
+},
+{
+    "name":"Porygon",
+    "types":["Normal"],
+    "min_level":15,
+    "max_level":20
+},
+{
+    "name":"Sentret",
+    "types":["Normal"],
+    "min_level":2,
+    "max_level":6
+},
+{
+    "name":"Hoothoot",
+    "types":["Normal","Flying"],
+    "min_level":3,
+    "max_level":7
+},
+{
+    "name":"Ledyba",
+    "types":["Bug","Flying"],
+    "min_level":3,
+    "max_level":7
+},
+{
+    "name":"Spinarak",
+    "types":["Bug","Poison"],
+    "min_level":3,
+    "max_level":7
+},
+{
+    "name":"Chinchou",
+    "types":["Water","Electric"],
+    "min_level":8,
+    "max_level":12
+},
+{
+    "name":"Togepi",
+    "types":["Fairy"],
+    "min_level":1,
+    "max_level":5
+},
+{
+    "name":"Natu",
+    "types":["Psychic","Flying"],
+    "min_level":8,
+    "max_level":12
+},
+{
+    "name":"Mareanie",
+    "types":["Poison","Water"],
+    "min_level":12,
+    "max_level":16
+},
+{
+    "name":"Phanpy",
+    "types":["Ground"],
+    "min_level":6,
+    "max_level":10
+},
+{
+    "name":"Elekid",
+    "types":["Electric"],
+    "min_level":10,
+    "max_level":15
+},
+{
+    "name":"Magby",
+    "types":["Fire"],
+    "min_level":10,
+    "max_level":15
+},
+{
+    "name":"Sneasel",
+    "types":["Dark","Ice"],
+    "min_level":12,
+    "max_level":18
+},
+{
+    "name":"Skitty",
+    "types":["Normal"],
+    "min_level":4,
+    "max_level":8
+},
+{
+    "name":"Meditite",
+    "types":["Fighting","Psychic"],
+    "min_level":8,
+    "max_level":12
+},
+{
+    "name":"Electrike",
+    "types":["Electric"],
+    "min_level":6,
+    "max_level":10
+},
+{
+    "name":"Numel",
+    "types":["Fire","Ground"],
+    "min_level":8,
+    "max_level":12
+},
+{
+    "name":"Spoink",
+    "types":["Psychic"],
+    "min_level":8,
+    "max_level":12
+},
+{
+    "name":"Corphish",
+    "types":["Water"],
+    "min_level":6,
+    "max_level":10
+},
+{
+    "name":"Snorunt",
+    "types":["Ice"],
+    "min_level":12,
+    "max_level":16
+},
+{
+    "name":"Beldum",
+    "types":["Steel","Psychic"],
+    "min_level":15,
+    "max_level":20
+},
+{
+    "name":"Starly",
+    "types":["Normal","Flying"],
+    "min_level":2,
+    "max_level":6
+},
+{
+    "name":"Bidoof",
+    "types":["Normal"],
+    "min_level":2,
+    "max_level":5
+},
+{
+    "name":"Budew",
+    "types":["Grass","Poison"],
+    "min_level":3,
+    "max_level":7
+},
+{
+    "name":"Bronzor",
+    "types":["Steel","Psychic"],
+    "min_level":10,
+    "max_level":14
+},
+{
+    "name":"Croagunk",
+    "types":["Poison","Fighting"],
+    "min_level":10,
+    "max_level":14
+},
+{
+    "name":"Snover",
+    "types":["Grass","Ice"],
+    "min_level":12,
+    "max_level":18
+}]
